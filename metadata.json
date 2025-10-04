@@ -1,0 +1,5 @@
+{
+  "name": "Yellowknife Pokedex Quest",
+  "description": "A dynamic, absurdist pokemon-themed text adventure about a jacked Canadian artist named Dratini on a quest to catch all the pokemon in Yellowknife. Features tracked stats, pokemon graphics, and a fishing minigame, all powered by Gemini.",
+  "requestFramePermissions": []
+}
